@@ -22,7 +22,7 @@
 
 Open file `$GOPATH/src/github.com/gofaith/faithdroid/main.go`
 
-Rewrite it width following code
+Rewrite it with following code
 ```go
 package faithdroid
 
@@ -41,7 +41,7 @@ Run command blow：
 
 Open this Android project with Android Studio ：`$GOPATH/src/github.com/gofaith/faithdroid/example-android-project`
 
-Then do the same things you do width Android Studio:
+Then do the same things you do with Android Studio:
 
 - 1.Build an .apk file
 
