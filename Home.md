@@ -1,5 +1,7 @@
 # Get started
 
+- [中文文档](https://github.com/gofaith/faithdroid/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
+
 - [Preparation](#preparation)
 - [Installation](#installation)
 - [Build & Run your first Faithdroid App](#build--run-your-first-faithdroid-app)
