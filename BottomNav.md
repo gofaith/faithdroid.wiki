@@ -13,10 +13,10 @@ func (a *MainActivity) OnCreate() {
 			GetBottomNavById("bn").SelectedItem(i)
 		}),
 		BottomNav(a).SetId("bn").Size(-2, -1).Menus(
-			MenuItem("one").onClick(func() {
+			MenuItem("one").Icon(`drawable://add`).OnClick(func() {
 				GetViewPagerById("vp").CurrentItem(0, true)
 			}),
-			MenuItem("two").onClick(func() {
+			MenuItem("two").Icon(`drawable://add`).OnClick(func() {
 				GetViewPagerById("vp").CurrentItem(1, true)
 			})))
 }
