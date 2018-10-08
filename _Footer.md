@@ -12,6 +12,7 @@
 - [Activity](https://github.com/gofaith/faithdroid/wiki/Activity%E7%A4%BA%E4%BE%8B)
 - [Permissions](https://github.com/gofaith/faithdroid/wiki/Permission)
 - [ListView](https://github.com/gofaith/faithdroid/wiki/ListView-(RecyclerView))
+- [Toolbar](https://github.com/gofaith/faithdroid/wiki/Toolbar)
 ---
 
 更多：
