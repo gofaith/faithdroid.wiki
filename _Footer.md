@@ -12,7 +12,6 @@
 - [Activity](https://github.com/gofaith/faithdroid/wiki/Activity%E7%A4%BA%E4%BE%8B)
 - [Permissions](https://github.com/gofaith/faithdroid/wiki/Permission)
 - [ListView](https://github.com/gofaith/faithdroid/wiki/ListView-(RecyclerView))
-- [Toolbar](https://github.com/gofaith/faithdroid/wiki/Toolbar)
 ---
 
 更多：
@@ -20,5 +19,8 @@
 - [Fab](https://github.com/gofaith/faithdroid/wiki/Fab)
 - [CheckBox](https://github.com/gofaith/faithdroid/wiki/CheckBox)
 - [RadioButton](https://github.com/gofaith/faithdroid/wiki/RadioButton)
+- [ViewPager](https://github.com/gofaith/faithdroid/wiki/ViewPager)
 - [BottomNav](https://github.com/gofaith/faithdroid/wiki/BottomNav)
+- [Toolbar](https://github.com/gofaith/faithdroid/wiki/Toolbar)
+- [TabLayout](https://github.com/gofaith/faithdroid/wiki/TabLayout)
 - [Get Installed Apps](https://github.com/gofaith/faithdroid/wiki/Get-Installed-Apps)
