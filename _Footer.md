@@ -19,4 +19,4 @@
 - [CheckBox](https://github.com/gofaith/faithdroid/wiki/CheckBox)
 - [RadioButton](https://github.com/gofaith/faithdroid/wiki/RadioButton)
 - [BottomNav](https://github.com/gofaith/faithdroid/wiki/BottomNav)
-- 
+- [Get Installed Apps](https://github.com/gofaith/faithdroid/wiki/Get-Installed-Apps)
