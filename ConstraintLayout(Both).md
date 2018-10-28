@@ -11,4 +11,4 @@ func (a *MainActivity) OnCreate() {
 }
 ```
 ![android](https://github.com/gofaith/faithdroid/blob/master/res/constraint_android.png?raw=true) 
-![ios](https://github.com/gofaith/faithdroid/blob/master/res/constraint_android.png?raw=true)
+![ios](https://github.com/gofaith/faithdroid/blob/master/res/constraint_ios.png?raw=true)
