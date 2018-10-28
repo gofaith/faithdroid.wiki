@@ -10,3 +10,5 @@ func (a *MainActivity) OnCreate() {
 		Button(a).SetId("half").Text("half width of parent").WidthPercent(0.5).Top2BottomOf("4th"))
 }
 ```
+![android](https://github.com/gofaith/faithdroid/blob/master/res/constraint_android.png?raw=true) 
+![ios](https://github.com/gofaith/faithdroid/blob/master/res/constraint_android.png?raw=true)
