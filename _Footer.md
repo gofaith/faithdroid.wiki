@@ -23,5 +23,5 @@
 - [BottomNav](https://github.com/gofaith/faithdroid/wiki/BottomNav)
 - [Toolbar](https://github.com/gofaith/faithdroid/wiki/Toolbar)
 - [TabLayout](https://github.com/gofaith/faithdroid/wiki/TabLayout)
-- [ConstraintLayout](hhttps://github.com/gofaith/faithdroid/wiki/ConstraintLayout(Both))
+- [ConstraintLayout](https://github.com/gofaith/faithdroid/wiki/ConstraintLayout(Both))
 - [Get Installed Apps](https://github.com/gofaith/faithdroid/wiki/Get-Installed-Apps)
